@@ -1,0 +1,8 @@
+
+{
+  "lavalifecycle.config.enabled": "Enable Lava Freezing",
+  "lavalifecycle.config.freezeChance": "Freezing Chance",
+  "lavalifecycle.config.overworldOnly": "Only Freeze Lava in the Overworld",
+  "lavalifecycle.config.general": "Lava Settings"
+}
+

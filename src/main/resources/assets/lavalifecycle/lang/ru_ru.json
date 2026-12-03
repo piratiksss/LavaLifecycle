@@ -1,0 +1,7 @@
+
+{
+  "lavalifecycle.config.enabled": "Включить замерзание лавы",
+  "lavalifecycle.config.freezeChance": "Вероятность замерзания",
+  "lavalifecycle.config.overworldOnly": "Замерзание только в обычном мире",
+  "lavalifecycle.config.general": "Настройки лавы"
+}
